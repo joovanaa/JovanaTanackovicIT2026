@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joovanaa.github.io/projekat-ija1/sitemap.xml
