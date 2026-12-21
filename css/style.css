@@ -248,3 +248,23 @@ padding: 35px 15px;
 width: 100%;
 }
 }
+
+.share {
+text-align: center;
+padding: 30px 20px;
+}
+
+.share button {
+padding: 12px 25px;
+background-color: midnightblue;
+color: white;
+border: none;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.share button:hover {
+background-color: #00adb5;
+transform: scale(1.05);
+}
+
